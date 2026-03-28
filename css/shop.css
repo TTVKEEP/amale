@@ -1,0 +1,284 @@
+.shop-hero {
+  border-bottom: 1px solid var(--line);
+  padding: 82px 0 48px;
+}
+
+.section-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  font-size: 0.68rem;
+}
+
+.shop-hero-title {
+  margin-top: 14px;
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  letter-spacing: 0.12em;
+  text-transform: lowercase;
+}
+
+.shop-hero-sub {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.filters-bar {
+  border-bottom: 1px solid var(--line);
+}
+
+.filters-bar.disabled {
+  opacity: 0.55;
+}
+
+.filters-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-tab {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 8px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.67rem;
+  cursor: pointer;
+}
+
+.filter-tab.active {
+  border-color: var(--ink);
+  color: #fff;
+  background: var(--ink);
+}
+
+.sort-select {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+}
+
+.products-section { padding: 36px 0 30px; }
+
+.products-count {
+  margin-bottom: 20px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.68rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  border: 1px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+.product-card-img {
+  aspect-ratio: 1;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.product-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-placeholder {
+  font-family: 'Bodoni Moda', serif;
+  letter-spacing: 0.15em;
+  font-size: 1.2rem;
+  color: #999;
+}
+
+.product-info { padding: 16px; }
+
+.product-category {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  font-size: 0.62rem;
+}
+
+.product-name {
+  margin-top: 7px;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 1.35rem;
+}
+
+.product-tagline {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  min-height: 2.6em;
+}
+
+.product-footer {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-price {
+  font-size: 0.92rem;
+}
+
+.add-to-cart {
+  border: 1px solid var(--ink);
+  background: #fff;
+  padding: 8px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.65rem;
+  cursor: pointer;
+}
+
+.add-to-cart:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.empty-products {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 32px;
+}
+
+.empty-products h2 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 1.7rem;
+}
+
+.empty-products p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.product-breadcrumb-wrap {
+  border-bottom: 1px solid var(--line);
+  margin-top: 8px;
+}
+
+.product-breadcrumb {
+  padding: 16px 32px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.product-breadcrumb strong {
+  color: var(--ink);
+}
+
+.product-detail {
+  padding: 42px 0;
+}
+
+.product-detail-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  align-items: start;
+}
+
+.product-detail-visual {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  aspect-ratio: 1;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.product-detail-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-detail-name {
+  margin-top: 8px;
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1;
+}
+
+.product-detail-desc {
+  margin-top: 16px;
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.product-detail-price {
+  margin-top: 14px;
+  font-size: 1.2rem;
+}
+
+.product-detail-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.product-missing {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 34px;
+}
+
+.product-missing h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 2rem;
+}
+
+.product-missing p {
+  margin-top: 8px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.product-loading { color: var(--muted); }
+
+@media (max-width: 980px) {
+  .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-detail-inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .filters-inner { padding: 14px 18px; flex-direction: column; align-items: flex-start; }
+  .products-grid { grid-template-columns: 1fr; }
+  .product-breadcrumb { padding: 14px 18px; }
+}

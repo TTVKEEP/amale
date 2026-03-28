@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMALE | Livraison et paiement</title>
+  <link rel="icon" type="image/png" href="assets/favicon-amale.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="checkout-main">
+    <section class="checkout-header">
+      <p class="hero-category">LIVRAISON</p>
+      <h1>Finaliser ma commande</h1>
+      <p class="account-muted">Choisissez votre pays de livraison, puis passez au paiement sécurisé Stripe.</p>
+      <a class="checkout-back" href="index.html">← Retour à la boutique</a>
+    </section>
+
+    <section class="checkout-grid">
+      <article class="checkout-card">
+        <h2>Articles sélectionnés</h2>
+        <div id="checkoutItems" class="checkout-items"></div>
+      </article>
+
+      <article class="checkout-card">
+        <h2>Livraison & paiement</h2>
+        <label class="checkout-label" for="checkoutCountry">Pays de livraison</label>
+        <select id="checkoutCountry" class="checkout-select"></select>
+
+        <div class="checkout-total-line"><span>Sous-total</span><strong id="checkoutSubtotal">0,00 €</strong></div>
+        <div class="checkout-total-line"><span id="checkoutShippingLabel">Livraison</span><strong id="checkoutShipping">0,00 €</strong></div>
+        <div class="checkout-total-line checkout-total"><span>Total à payer</span><strong id="checkoutTotal">0,00 €</strong></div>
+
+        <button id="payBtn" class="primary-btn">Payer</button>
+        <p id="checkoutStatus" class="contact-status"></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/checkout.js"></script>
+</body>
+</html>

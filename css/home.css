@@ -1,0 +1,70 @@
+.hero {
+  min-height: calc(100vh - 78px);
+  display: grid;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-inner {
+  padding: 90px 32px 100px;
+  max-width: 860px;
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.68rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(3rem, 12vw, 8rem);
+  line-height: 0.95;
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+}
+
+.hero-sub {
+  margin-top: 24px;
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.hero-actions {
+  margin-top: 34px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.about {
+  padding: 92px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about h2 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: 0.02em;
+}
+
+.about p {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.8;
+  max-width: 720px;
+}
+
+@media (max-width: 780px) {
+  .hero-inner { padding: 60px 18px; }
+  .about-grid { grid-template-columns: 1fr; gap: 18px; }
+}

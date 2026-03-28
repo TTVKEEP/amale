@@ -1,0 +1,16 @@
+{
+  "name": "amale-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site e-commerce AMALE avec synchronisation produits Stripe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.15",
+    "stripe": "^17.7.0"
+  }
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMALE | Commande confirmée</title>
+  <link rel="icon" type="image/png" href="assets/favicon-amale.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="confirm-main">
+    <div class="confirm-glow"></div>
+    <section class="confirm-card">
+      <div class="confirm-check" aria-hidden="true">✓</div>
+      <p class="hero-category">PAIEMENT VALIDÉ</p>
+      <h1>Commande confirmée</h1>
+      <p class="account-muted">Merci pour votre achat. Votre commande est bien enregistrée et en préparation.</p>
+      <p id="confirmSession" class="confirm-session"></p>
+      <div class="confirm-actions">
+        <a class="primary-btn" href="index.html">Retour à l'accueil</a>
+        <a class="primary-btn alt-btn" href="compte.html">Voir mon espace personnel</a>
+      </div>
+    </section>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  </main>
+
+  <script src="js/confirmation.js"></script>
+</body>
+</html>

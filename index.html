@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMALE | Crème de Chebe Naturelle</title>
+  <link rel="icon" type="image/png" href="assets/favicon-amale.png" />
+  <meta name="description" content="Crèmes de chebe naturel tchadien. Soins capillaires et corporels inspirés des rituels traditionnels du Tchad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="home-page">
+  <header class="top-nav" id="topNav">
+    <div class="nav-block nav-left">
+      <button class="icon-btn" id="menuBtn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button class="nav-text nav-action" id="menuTextBtn">Menu</button>
+      <button class="icon-btn" id="searchBtn" aria-label="Recherche">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      </button>
+      <button class="nav-search nav-action" id="searchTextBtn">Que recherchez-vous ?</button>
+    </div>
+
+    <a href="#" class="brand" id="brandBtn">AMALE</a>
+
+    <div class="nav-block nav-right">
+      <button class="nav-text link-muted nav-action" id="contactBtn">Contactez-nous</button>
+      <button class="icon-btn" id="favoritesBtn" aria-label="Favoris">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      </button>
+      <button class="icon-btn" id="profileBtn" aria-label="Profil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.8-4 5-6 8-6s6.2 2 8 6"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="Panier">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h14l-1.5 8.5H8z"/><path d="M6 8L4.5 4H2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="side-panel" id="menuPanel" aria-hidden="true">
+    <div class="panel-head">
+      <h2>Menu</h2>
+      <button class="panel-close" data-close-panel="menuPanel">×</button>
+    </div>
+    <nav class="panel-links"><a href="index.html#maison">La maison</a><a href="articles.html">Boutique</a><a href="index.html#nouveautes">Nouveautés</a><a href="notre-histoire.html">Notre histoire</a><a href="origine-chebe.html">Origine du chebe (Tchad)</a><a href="contact.html">Contact</a></nav>
+  </aside>
+
+  <aside class="side-panel" id="searchPanel" aria-hidden="true">
+    <div class="panel-head">
+      <h2>Recherche</h2>
+      <button class="panel-close" data-close-panel="searchPanel">×</button>
+    </div>
+    <label class="search-label" for="searchInput">Nom d'article</label>
+    <input id="searchInput" class="search-input" type="text" placeholder="Ex: Crème de chebe" />
+    <div id="searchResults" class="search-results"></div>
+  </aside>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="panel-head">
+      <h2>Panier</h2>
+      <button class="panel-close" id="cartCloseBtn">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total</span><strong id="cartTotal">0 €</strong></div>
+      <button class="primary-btn" id="checkoutBtn">Finaliser la commande</button>
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <main>
+    <section class="hero" id="maison" aria-label="Collection mise en avant">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="assets/hero-video-2.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-overlay">
+        <p class="hero-category">TCHAD · HÉRITAGE CAPILLAIRE</p>
+        <h1 class="hero-title">Découvrez le chebe du Tchad</h1>
+        <a href="#nouveautes" class="hero-link">Comprendre le rituel protecteur</a>
+      </div>
+    </section>
+
+    <section class="intro-block reveal" id="signature">
+      <p class="hero-category">SIGNATURE AMALE</p>
+      <h2>Le chébé: un soin protecteur, pas une promesse magique</h2>
+      <p>
+        Le chébé est une poudre végétale traditionnelle du Tchad, utilisée depuis des générations
+        par les femmes, notamment les Bassara Arabs. Son rôle principal est de renforcer les
+        cheveux, limiter la casse et aider à conserver la longueur.
+      </p>
+      <a class="catalogue-link" href="articles.html">Découvrir tout le catalogue</a>
+    </section>
+
+    <section class="media-press reveal" aria-label="Les médias en parlent">
+      <div class="section-head">
+        <p class="hero-category">LES MÉDIAS EN PARLENT</p>
+        <h2>Le chébé tchadien expliqué en reportage</h2>
+      </div>
+      <p class="media-press-source">Extrait vidéo: <strong>FRANCE 24</strong></p>
+      <div class="media-press-video-wrap">
+        <video class="media-press-video" controls preload="metadata" playsinline>
+          <source src="assets/media-chebe-france24.mp4" type="video/mp4" />
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+      </div>
+    </section>
+
+    <section class="before-after reveal" aria-label="Avant après sur 3 mois">
+      <div class="section-head">
+        <p class="hero-category">RÉSULTAT VISIBLE</p>
+        <h2>En 3 mois de routine régulière: des cheveux plus disciplinés, plus résistants</h2>
+      </div>
+      <div class="before-after-grid">
+        <figure class="ba-card ba-before">
+          <img src="assets/avant-chebe.png" alt="Avant routine AMALE" />
+          <figcaption>Avant</figcaption>
+        </figure>
+        <figure class="ba-card ba-after">
+          <img src="assets/apres-chebe.jpg" alt="Après 3 mois de routine AMALE" />
+          <figcaption>Après (3 mois)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature-split reveal">
+      <figure class="feature-image">
+        <img src="assets/pexels-cottonbro-4154173.jpg" alt="Portrait cheveux bouclés AMALE" />
+      </figure>
+      <div class="feature-text">
+        <h3>Comment fonctionne le rituel</h3>
+        <p>Traditionnellement, le chébé est mélangé avec des huiles ou du beurre (comme le karité), puis appliqué sur les longueurs, souvent avec des tresses protectrices.</p>
+        <div class="feature-tags">
+          <span>Protection des longueurs</span>
+          <span>Moins de casse</span>
+          <span>Cheveux plus résistants</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="big-image reveal" aria-label="Image de campagne pleine largeur">
+      <img src="assets/market-richard.jpg" alt="Scène de marché au Tchad" />
+    </section>
+
+    <section class="ritual reveal">
+      <div class="section-head">
+        <h2>Ce qu’il faut retenir du chébé</h2>
+      </div>
+      <div class="ritual-grid">
+        <article>
+          <span>01</span>
+          <h3>Soin protecteur</h3>
+          <p>Le chébé agit surtout comme un bouclier de la fibre pour réduire la casse au quotidien.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Longueur conservée</h3>
+          <p>Il ne fait pas pousser directement, mais il aide à garder les cheveux longs en les protégeant mieux.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Rituel ancré au Tchad</h3>
+          <p>Sa force vient d’une pratique transmise depuis des générations, adaptée aujourd’hui en routine moderne.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="roots-section reveal">
+      <figure class="roots-image">
+        <img src="assets/pexels-khalifa-yahaya-650488521-36218667.jpg" alt="Portrait naturel en tenue traditionnelle" />
+      </figure>
+      <div class="roots-text">
+        <p class="hero-category">AU PLUS PRÈS DE LA RACINE</p>
+        <h2>Des gestes simples, réguliers et protecteurs</h2>
+        <p>
+          Le résultat vient de la régularité: application sur les longueurs, coiffage protecteur
+          et nutrition adaptée. L’objectif est clair: des cheveux plus résistants et moins cassants.
+        </p>
+      </div>
+    </section>
+
+    <section class="impact-strip reveal">
+      <article>
+        <h3>Histoire réelle</h3>
+        <p>Un savoir capillaire traditionnel tchadien, reconnu pour sa logique protectrice.</p>
+      </article>
+      <article>
+        <h3>Objectif précis</h3>
+        <p>Renforcer les cheveux et limiter la casse pour préserver la longueur.</p>
+      </article>
+      <article>
+        <h3>Message honnête</h3>
+        <p>Le chébé protège la fibre; ce n’est pas un accélérateur de pousse directe.</p>
+      </article>
+    </section>
+
+    <section class="quote-band reveal">
+      <blockquote>
+        « Le chébé protège vos longueurs pour mieux conserver vos cheveux. »
+      </blockquote>
+      <img src="assets/pexels-ana-gonzalez-1669645196-36466150.jpg" alt="Visage et cheveux naturels" />
+    </section>
+
+    <section class="catalogue reveal" id="nouveautes">
+      <div class="section-head">
+        <h2>Sélection des nouveaux articles</h2>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+      <div class="catalogue-actions">
+        <a href="articles.html" class="catalogue-link">Voir tous les articles</a>
+      </div>
+    </section>
+
+    <section class="engagements" id="engagements">
+      <h3>Notre engagement de clarté</h3>
+      <p>Nos produits s’inspirent du rituel tchadien du chébé avec une approche simple: protéger la fibre, limiter la casse et aider à conserver la longueur, sans promesses irréalistes.</p>
+    </section>
+  </main>
+
+  <section class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card" id="modalCard"></div>
+  </section>
+
+  <button class="chat-widget" id="chatBtn" aria-label="Chat">Chat</button>
+  <section class="chat-panel" id="chatPanel" aria-hidden="true">
+    <div class="panel-head">
+      <h2>Conseil rapide</h2>
+      <button class="panel-close" id="chatCloseBtn">×</button>
+    </div>
+    <p>Nos crèmes au chebe sont adaptées aux cheveux secs et cassants. Cliquez ci-dessous pour une réponse rapide.</p>
+    <div class="chat-actions">
+      <button class="ghost-btn" data-chat="ingredients">Ingrédients</button>
+      <button class="ghost-btn" data-chat="usage">Utilisation</button>
+      <button class="ghost-btn" data-chat="origine">Origine</button>
+    </div>
+    <p class="chat-answer" id="chatAnswer">Posez votre question.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>AMALE</h3>
+        <p>Maison de soins capillaires inspirée du rituel de chebe tchadien, pensée pour une beauté naturelle exigeante.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="#maison">La maison</a>
+        <a href="#signature">Signature</a>
+        <a href="#nouveautes">Nouveautés</a>
+        <a href="articles.html">Tous les articles</a>
+        <a href="notre-histoire.html">Notre histoire</a>
+        <a href="origine-chebe.html">Origine du chebe</a>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <a href="cgv.html#livraison">Livraison & retours</a>
+        <a href="faq.html">FAQ</a>
+        <a href="conseils-utilisation.html">Conseils d'utilisation</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: amale.contact125@gmail.com</p>
+        <p>N'Djamena · Tchad</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AMALE. Tous droits réservés.</span>
+      <div class="footer-legal">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

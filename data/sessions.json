@@ -1,0 +1,22 @@
+[
+  {
+    "id": "0e0a1a2defb039062afa174f0708345be837cda777f1292a",
+    "user": {
+      "id": "9e2b2d49-68ba-439b-a046-7a5d430a9f61",
+      "name": "Abderaman",
+      "email": "mysterrkazo72@gmail.com",
+      "role": "client"
+    },
+    "expiresAt": 1777284875050
+  },
+  {
+    "id": "99a5b8dbc7a1b2e8d2920fbbd839ecde43c8943c5c5d663d",
+    "user": {
+      "id": "9ba76999-77c5-4499-a132-1d8f908f0ea6",
+      "name": "Djamil Ahmat",
+      "email": "lceramic@msn.com",
+      "role": "client"
+    },
+    "expiresAt": 1777287465466
+  }
+]

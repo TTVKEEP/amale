@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cf5d262b-6a90-4d54-829b-620200be2570",
+    "name": "Superutilisateur AMALE",
+    "email": "admin@amale.local",
+    "role": "superadmin",
+    "passwordHash": "795e0e234aac547833f9c46fea12e669:0897a0fb4c94c9e6314216d6c16079620b3ed7bf289a26fa67320497cc2a56f9ddd3527abedca6d4c2b15287462e46e17ce382e4dadd1bfdb96bb1a32b62548a",
+    "createdAt": "2026-03-27T06:33:12.994Z"
+  },
+  {
+    "id": "9e2b2d49-68ba-439b-a046-7a5d430a9f61",
+    "name": "Abderaman",
+    "email": "mysterrkazo72@gmail.com",
+    "role": "client",
+    "passwordHash": "34c0598f91315ef0790007e3b913e112:e90f85b52fb1d6a2047cec8ffc9b79fe8924ac3e11786ddd932cb6fbdd7cd158a9377ed6ad257ddc17c2cc62641f56deaf5a55be6bd05d58f67803c8353c89a2",
+    "createdAt": "2026-03-28T07:43:25.026Z",
+    "stripeCustomerId": "cus_UEMfIMqFXsCB8z"
+  },
+  {
+    "id": "9ba76999-77c5-4499-a132-1d8f908f0ea6",
+    "name": "Djamil Ahmat",
+    "email": "lceramic@msn.com",
+    "role": "client",
+    "stripeCustomerId": "cus_UENMM0nW5hR85t",
+    "profile": {
+      "phone": "",
+      "line1": "",
+      "line2": "",
+      "postalCode": "",
+      "city": "",
+      "state": "",
+      "country": "FR"
+    },
+    "passwordHash": "56619963c54557f652cefabc2ae61330:d35b68cbd1e398a802c6a5e1c5323cd6cda40c4ad83964045bfa64df3ec50a4d8a1f134f362cb967aa449bdd3f8cfd5c8ac168bb7303b25772db0ef382b9e026",
+    "createdAt": "2026-03-28T10:57:44.515Z"
+  }
+]
